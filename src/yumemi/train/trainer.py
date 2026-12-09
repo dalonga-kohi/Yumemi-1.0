@@ -75,6 +75,7 @@ def _save(path: Path, state: dict[str, Any]) -> None:
 
 def train(cfg: TrainConfig, out_dir: Path, fresh: bool = False) -> TrainResult:
     trace = tracer()
+    torch.set_num_threads(os.cpu_count() or 1)
     device = resolve_device(cfg.device)
     layout = DatasetLayout(cfg.dataset_root())
     train_data = TokenDataset(layout.tokens(cfg.train.corpus, cfg.train.split))
@@ -101,8 +102,8 @@ def train(cfg: TrainConfig, out_dir: Path, fresh: bool = False) -> TrainResult:
         result.step = result.resumed_from = state["step"]
         result.history = state["history"]
         trace.event("train.resume", step=result.step, checkpoint=str(checkpoint))
-    trace.event("train.start", params=model.num_params(), device=str(device), train_tokens=train_data.tokens,
-                model=model_cfg.model_dump())
+    trace.event("train.start", params=model.num_params(), device=str(device), threads=torch.get_num_threads(),
+                train_tokens=train_data.tokens, model=model_cfg.model_dump())
 
     model.train()
     started, tokens_seen = time.perf_counter(), 0

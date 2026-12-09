@@ -29,6 +29,14 @@ dev = ["pytest>=8.2", "ruff>=0.5"]
 [project.scripts]
 yumemi = "yumemi.cli.app:main"
 
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu130", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
