@@ -42,6 +42,7 @@ Useful options:
 ```powershell
 uv run yumemi data build configs/data/lab.yaml
 uv run yumemi train configs/train/lab.yaml            # char GPT, 4 layers x 128, 2,500 steps
+uv run yumemi sample data/checkpoints/lab --prompt "ROMEO:"   # size, scores and generated text
 ```
 
 The trainer prints bits/token on each eval split and a sampled text. It checkpoints to `data/checkpoints/<name>/last.pt` and resumes from it when run again; `--fresh` starts over, `--set steps=500` overrides any value.
