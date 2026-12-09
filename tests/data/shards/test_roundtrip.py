@@ -14,7 +14,9 @@ def test_documents_roundtrip_across_shards(tmp_path):
     assert manifest["docs"] == 4
     assert manifest["tokens"] == sum(len(d) + 1 for d in docs)
     assert len(manifest["shards"]) > 1
-    assert [d.tolist() for d in TokenDataset(tmp_path).documents()] == docs
+    dataset = TokenDataset(tmp_path)
+    assert [d.tolist() for d in dataset.documents()] == docs
+    assert [dataset.document(i).tolist() for i in range(len(dataset))] == docs
 
 
 def test_large_vocab_uses_uint32(tmp_path):

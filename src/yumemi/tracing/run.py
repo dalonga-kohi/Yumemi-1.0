@@ -23,7 +23,7 @@ def _now() -> str:
 
 
 def new_run_id(name: str) -> str:
-    return f"{datetime.now().strftime('%Y%m%d-%H%M%S')}-{name}"
+    return f"{datetime.now().strftime('%Y%m%d-%H%M%S%f')}-{name}"
 
 
 class Tracer:

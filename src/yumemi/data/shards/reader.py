@@ -29,6 +29,17 @@ class TokenDataset:
     def _offsets(self) -> list[np.ndarray]:
         return [np.load(self.directory / f"{s['name']}.offsets.npy") for s in self.manifest["shards"]]
 
+    def __len__(self) -> int:
+        return self.manifest["docs"]
+
+    def document(self, index: int) -> np.ndarray:
+        for tokens, offsets in zip(self._shards, self._offsets, strict=True):
+            if index < len(offsets):
+                end = offsets[index + 1] if index + 1 < len(offsets) else len(tokens)
+                return np.asarray(tokens[offsets[index]:end - 1])
+            index -= len(offsets)
+        raise IndexError(index)
+
     def documents(self) -> Iterator[np.ndarray]:
         for tokens, offsets in zip(self._shards, self._offsets, strict=True):
             ends = [*offsets[1:], len(tokens)]

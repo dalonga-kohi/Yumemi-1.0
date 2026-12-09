@@ -24,7 +24,7 @@ def read_jsonl(path: Path) -> Iterator[dict[str, Any]]:
 @contextmanager
 def atomic_jsonl_writer(path: Path) -> Iterator["JsonlWriter"]:
     path.parent.mkdir(parents=True, exist_ok=True)
-    partial = path.with_name(path.name + ".partial")
+    partial = path.with_name(f"{path.stem}.partial{path.suffix}")
     writer = JsonlWriter(_open(partial, "wb"))
     try:
         yield writer

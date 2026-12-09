@@ -15,8 +15,9 @@ dependencies = [
     "huggingface-hub>=0.24",
     "tokenizers>=0.19",
     "psutil>=5.9",
-    "datasketch>=1.6",
+    "datasketch>=2.0",
     "requests>=2.32",
+    "tzdata>=2024.1",
 ]
 
 [project.optional-dependencies]
