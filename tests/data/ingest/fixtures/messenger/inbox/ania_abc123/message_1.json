@@ -1,0 +1,46 @@
+{
+ "participants": [
+  {
+   "name": "Sebastian Test"
+  },
+  {
+   "name": "Ania \u00c5\u0081\u00c4\u0099cka"
+  }
+ ],
+ "title": "Ania \u00c5\u0081\u00c4\u0099cka",
+ "is_still_participant": true,
+ "thread_path": "inbox/ania_abc123",
+ "magic_words": [],
+ "messages": [
+  {
+   "sender_name": "Sebastian Test",
+   "timestamp_ms": 1796848020000,
+   "content": "\u00c5\u009bwietnie, dzi\u00c4\u0099ki! \u00f0\u009f\u0098\u0080",
+   "type": "Generic"
+  },
+  {
+   "sender_name": "Ania \u00c5\u0081\u00c4\u0099cka",
+   "timestamp_ms": 1796847990000,
+   "photos": [
+    {
+     "uri": "photos/1.jpg",
+     "creation_timestamp": 1796847990
+    }
+   ],
+   "type": "Generic"
+  },
+  {
+   "sender_name": "Ania \u00c5\u0081\u00c4\u0099cka",
+   "timestamp_ms": 1796847960000,
+   "content": "Ania \u00c5\u0081\u00c4\u0099cka called you.",
+   "call_duration": 60,
+   "type": "Call"
+  },
+  {
+   "sender_name": "Sebastian Test",
+   "timestamp_ms": 1796847930000,
+   "is_unsent": true,
+   "type": "Generic"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "about": "Telegram Desktop export",
+ "personal_information": {"first_name": "Sebastian", "user_id": 1001},
+ "chats": {
+  "about": "chats",
+  "list": [
+   {"name": "Ania", "type": "personal_chat", "id": 4242, "messages": [
+    {"id": 1, "type": "message", "date": "2026-12-09T20:23:05", "date_unixtime": "1796847785",
+     "from": "Sebastian", "from_id": "user1001", "text": "pierwszy"}
+   ]},
+   {"name": "Ania", "type": "personal_chat", "id": 777, "messages": [
+    {"id": 1, "type": "message", "date": "2026-12-09T20:24:10", "date_unixtime": "1796847850",
+     "from": "Ania", "from_id": "user2002", "text": "drugi czat o tej samej nazwie"}
+   ]}
+  ]
+ }
+}
