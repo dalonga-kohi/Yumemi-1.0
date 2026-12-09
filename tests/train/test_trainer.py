@@ -67,6 +67,13 @@ def test_resume_after_interruption_matches_uninterrupted_run(dataset, tmp_path, 
         assert torch.equal(tensor, resumed.model.state_dict()[name]), name
 
 
+def test_resume_on_default_device(dataset, tmp_path):
+    train(_config(dataset, steps=10, device="auto"), tmp_path / "ckpt")
+    resumed = train(_config(dataset, steps=20, device="auto"), tmp_path / "ckpt")
+    assert resumed.resumed_from == 10
+    assert resumed.step == 20
+
+
 def test_fresh_ignores_existing_checkpoint(dataset, tmp_path):
     train(_config(dataset, steps=10), tmp_path / "ckpt")
     again = train(_config(dataset, steps=10), tmp_path / "ckpt", fresh=True)
