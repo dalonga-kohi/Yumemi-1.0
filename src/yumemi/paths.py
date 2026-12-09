@@ -29,6 +29,10 @@ def datasets_dir() -> Path:
     return data_dir() / "datasets"
 
 
+def checkpoints_dir() -> Path:
+    return data_dir() / "checkpoints"
+
+
 def runs_dir() -> Path:
     return project_root() / "runs"
 
