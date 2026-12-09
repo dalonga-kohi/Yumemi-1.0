@@ -6,6 +6,7 @@ app = typer.Typer(help="Yumemi: an always-on, continually learning chat model.",
 app.add_typer(data.app, name="data")
 app.add_typer(runs.app, name="runs")
 app.command()(train.train)
+app.command()(train.sample)
 
 
 def main() -> None:

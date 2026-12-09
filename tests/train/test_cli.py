@@ -37,3 +37,10 @@ def test_train_command_reports_bits_and_writes_checkpoint(tmp_path, monkeypatch)
     assert "general/val" in result.output
     assert (tmp_path / "data" / "checkpoints" / "cli" / "last.pt").exists()
     assert list((tmp_path / "runs").glob("*-train-cli/metrics.json"))
+
+    sampled = CliRunner().invoke(app, ["sample", str(tmp_path / "data" / "checkpoints" / "cli"),
+                                       "--prompt", "abc", "--tokens", "6", "--device", "cpu"])
+
+    assert sampled.exit_code == 0, sampled.output
+    assert "step 4" in sampled.output
+    assert "abc" in sampled.output

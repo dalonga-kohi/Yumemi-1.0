@@ -60,6 +60,13 @@ def bits_per_token(model: GPT, data: TokenDataset, batch_size: int, max_tokens: 
     return total_nats / total_tokens / math.log(2)
 
 
+def load_checkpoint(path: Path, device: torch.device) -> tuple[GPT, TrainConfig, dict[str, Any]]:
+    state = torch.load(path / CHECKPOINT if path.is_dir() else path, map_location="cpu", weights_only=False)
+    model = GPT(GPTConfig.model_validate(state["model_config"]))
+    model.load_state_dict(state["model"])
+    return model.to(device).eval(), TrainConfig.model_validate(state["train_config"]), state
+
+
 def _optimizer(model: GPT, cfg: TrainConfig, device: torch.device) -> torch.optim.AdamW:
     decay = [p for p in model.parameters() if p.dim() >= 2]
     rest = [p for p in model.parameters() if p.dim() < 2]

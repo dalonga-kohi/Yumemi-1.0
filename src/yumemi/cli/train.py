@@ -41,3 +41,33 @@ def train(
     console.rule("sample")
     console.print(tokenizer.decode(result.sample), markup=False, emoji=False)
     console.print(f"checkpoint: {checkpoint_dir}\nrun: {active.dir}")
+
+
+def sample(
+    checkpoint: Annotated[Path, typer.Argument(exists=True, help="Checkpoint dir or .pt file.")],
+    prompt: Annotated[str, typer.Option(help="Text to continue. Empty starts a new document.")] = "",
+    tokens: Annotated[int, typer.Option(help="Tokens to generate.")] = 300,
+    temperature: Annotated[float, typer.Option(help="Below 1 is safer, above 1 is wilder.")] = 0.8,
+    seed: int = 0,
+    device: str = "auto",
+) -> None:
+    """Show a checkpoint's size and scores, then generate text from it."""
+    import torch
+
+    from yumemi.train import load_checkpoint, resolve_device
+
+    target = resolve_device(device)
+    model, cfg, state = load_checkpoint(checkpoint, target)
+    tokenizer = load_saved(DatasetLayout(cfg.dataset_root()).tokenizer)
+    shape = model.cfg
+    console.print(f"{cfg.name}: step {state['step']}, {model.num_params():,} params, {shape.n_layer} layers x "
+                  f"{shape.n_embd} wide, {shape.n_head} heads, context {shape.block_size}, vocab {shape.vocab_size}")
+    for name, values in state["history"].items():
+        if values:
+            console.print(f"  {name}: {values[-1]:.4f} bits/token")
+    ids = tokenizer.encode(prompt) if prompt else [tokenizer.eos_id]
+    start = torch.tensor([ids], dtype=torch.long, device=target)
+    generator = torch.Generator(device=target).manual_seed(seed)
+    out = model.generate(start, tokens, temperature=temperature, generator=generator)[0].tolist()
+    console.rule("sample")
+    console.print(tokenizer.decode(out), markup=False, emoji=False)
