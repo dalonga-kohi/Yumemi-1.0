@@ -9,7 +9,7 @@ Current stage: data. The pipeline gathers, cleans, splits and tokenizes everythi
 ## Setup
 
 ```powershell
-uv sync
+uv sync --extra train   # torch from the PyTorch CUDA index; plain `uv sync` skips training
 uv run pytest
 ```
 
@@ -36,6 +36,15 @@ Useful options:
 - `--set corpora.web.sources.0.params.max_chars=20000000` overrides any config value.
 - `--trace debug|trace` raises detail: resource sampling, dropped and modified records, token samples.
 - `--offline` uses only cached downloads.
+
+## Train the tiny lab
+
+```powershell
+uv run yumemi data build configs/data/lab.yaml
+uv run yumemi train configs/train/lab.yaml            # char GPT, 4 layers x 128, 2,500 steps
+```
+
+The trainer prints bits/token on each eval split and a sampled text. It checkpoints to `data/checkpoints/<name>/last.pt` and resumes from it when run again; `--fresh` starts over, `--set steps=500` overrides any value.
 
 ## Tracing
 

@@ -20,6 +20,8 @@ Python 3.12, `uv`, src layout. Every component is built from config through a `R
 | `src/yumemi/data/tokenization/` | `char` and `hf` tokenizers (`tokenizers`) |
 | `src/yumemi/data/shards/` | `ShardWriter`, `TokenDataset` (memmap token shards) |
 | `src/yumemi/data/pipeline/` | Stages: gather → process → split → tokenize → report |
+| `src/yumemi/model/` | `GPT`, `GPTConfig`: decoder-only transformer with tied embeddings |
+| `src/yumemi/train/` | `TrainConfig`, `train`: streams random windows from token shards, evaluates bits/token, checkpoints and resumes |
 | `src/yumemi/cli/` | `yumemi` Typer app |
 
 Registries live in `data/sources/base.py`, `data/processing/base.py`, `data/tokenization/base.py`.
@@ -48,8 +50,11 @@ data/datasets/<name>/
   tokenizer/
   probes/<name>.jsonl
   report.json
+data/checkpoints/<name>/last.pt model, optimizer, RNG state and step; `yumemi train` resumes from it
 runs/<run id>/                  events, summary, samples, resources, reports
 ```
+
+Training (`torch`) is the optional `train` extra: `uv sync --extra train`. On Windows and Linux it comes from the PyTorch CUDA index set in `pyproject.toml`. The CLI imports it only inside `yumemi train`.
 
 Shards: flat token arrays (`uint16` when vocab ≤ 65536, else `uint32`), every document followed by EOS; `.offsets.npy` holds document start indices.
 
