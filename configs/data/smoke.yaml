@@ -1,0 +1,27 @@
+name: smoke
+seed: 1337
+tokenizer:
+  spec: {kind: char}
+shard_tokens: 1048576
+corpora:
+  user:
+    kind: chat
+    sources:
+      - kind: synthetic_user
+        params: {persona: lab, n_user_messages: 120, days: 10}
+    steps:
+      - kind: normalize
+      - kind: exact_dedup
+    splitter:
+      kind: by_session_date
+      params: {test_fraction: 0.2, val_fraction: 0.1}
+probes:
+  facts:
+    kind: synthetic_user_facts
+    params: {persona: lab}
+  safety:
+    kind: safety
+    params: {limit: 20}
+trace:
+  level: trace
+  resource_interval_s: 1.0

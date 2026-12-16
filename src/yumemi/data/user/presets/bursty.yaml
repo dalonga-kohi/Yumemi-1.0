@@ -1,0 +1,194 @@
+name: bursty
+author: zoe
+partner_name: sam
+fact_mention_prob: 0.15
+style:
+  lowercase_prob: 0.80
+  slang:
+    omg: 0.24
+    lol: 0.24
+    fr: 0.20
+    bestie: 0.12
+    wait: 0.14
+  emoji_rate: 0.72
+  emojis: ["😂", "✨", "😭", "🔥", "💀", "🫶", "🎉", "👀", "🧋", "🌮"]
+  typo_rate: 0.07
+  punctuation:
+    drop_period_prob: 0.96
+    exclamation_rate: 0.34
+    ellipsis_rate: 0.10
+    question_repeat_rate: 0.22
+  length_weights:
+    short: 0.74
+    medium: 0.21
+    long: 0.05
+  burstiness: 0.72
+  max_burst: 4
+  active_hours: [11, 23]
+
+facts:
+  cat_name: mochi
+  university: ucla
+  city: seattle
+  favorite_food: tacos
+  hobby: thrifting
+  favorite_drink: boba
+
+fact_templates:
+  cat_name:
+    - "My cat {value} just knocked my water bottle off the desk!"
+    - "My cat is named {value} and she acts like a tiny cloud."
+    - "Just took twenty photos of my cat {value} sleeping in a box."
+    - "Why is {value} yelling at the fridge like she pays rent?"
+    - "Got a new feather toy for {value} and she went feral."
+    - "My cat {value} curled up right on my clean sweater again."
+  university:
+    - "Walked across {value} in full sun and regretted wearing a jacket."
+    - "I study at {value} and the campus stairs are a literal workout."
+    - "Met my study group on the lawn at {value} this afternoon."
+    - "The coffee line at {value} was wrapping out the door today."
+    - "Honestly love the sunset view from the steps at {value}."
+    - "Still trying to register for an elective at {value} before it fills up."
+  city:
+    - "I live in {value} and the cozy cafe density here is unmatched."
+    - "Just caught the ferry view across {value} with my friends."
+    - "Every weekend in {value} there is a random street market popping up."
+    - "The skyline in {value} looked so pink tonight."
+    - "Walking around {value} with headphones on is my top therapy."
+    - "Rainy evenings in {value} just make me want soup immediately."
+  favorite_food:
+    - "My favorite food is {value} and I am already craving them."
+    - "Found a tiny truck selling crispy {value} with the best salsa."
+    - "If someone invites me for {value} I drop everything immediately."
+    - "Tried making street {value} at home and the cilantro went everywhere."
+    - "Nothing beats late night {value} after a concert."
+    - "My entire budget this month went straight to {value}."
+  hobby:
+    - "My favorite hobby is {value} and I just scored a vintage denim jacket."
+    - "Spent three hours {value} on Saturday and found two amazing mugs."
+    - "Dragging my roommate {value} with me this weekend."
+    - "The thrill of {value} and spotting something cool on the last rack!"
+    - "Half my closet came from weekend {value} trips."
+    - "Found a retro camera bag while {value} downtown."
+  favorite_drink:
+    - "My favorite drink is {value} with brown sugar pearls."
+    - "Rewarded myself with {value} after finishing that quiz."
+    - "The new shop down the street makes the best taro {value}."
+    - "Cannot walk past a {value} spot without stopping."
+    - "Running on vibes and iced {value} right now."
+    - "Ordered {value} at half sweetness and it was perfection."
+
+topics:
+  hangouts:
+    user:
+      - "We should totally grab food after class tomorrow!"
+      - "Just saw the cutest little bakery open two blocks away."
+      - "My roommate and I stayed up making playlists until 2am."
+      - "Almost missed the bus because I could not find my keys."
+      - "We ended up sitting on the pier watching the boats forever."
+      - "Someone brought a tiny disposable camera to the picnic."
+      - "The brunch spot had a forty minute wait so we got pastries instead."
+      - "I am literally five minutes away I swear."
+      - "Found a rooftop patio with string lights and zero crowd."
+      - "We played board games for four hours and got way too competitive."
+      - "Planning a weekend road trip if anyone has a working aux cord."
+      - "Just walked ten thousand steps without even noticing."
+    burst:
+      - "Wait hear me out."
+      - "You would have loved it!"
+      - "Sending pics in a second."
+      - "Literally obsessed right now."
+      - "Tell me you are free Friday?"
+      - "I am still laughing about it."
+      - "Hold on let me check my calendar."
+      - "No because why was that so fun."
+    elaborations:
+      - "Honestly we need to do that again before finals start."
+      - "The whole vibe was ten out of ten."
+      - "Next time you are definitely coming with us."
+      - "My phone battery barely survived the night."
+      - "I swear the best plans are always last minute."
+      - "Still recovering from how much we walked."
+    partner:
+      - "Count me in for Friday!"
+      - "Send the photos, I want to see!"
+      - "Wait which bakery opened up?"
+      - "Haha classic you being five minutes away."
+      - "That sounds like such a good weekend."
+      - "Let me know what time works for you."
+
+  music:
+    user:
+      - "This new album just dropped and track four is on repeat."
+      - "Got tickets to that tiny indie show next month!"
+      - "My headphones are basically glued to my ears all day."
+      - "Found a live acoustic session that gave me instant chills."
+      - "Spent an hour making a hyper-specific rainy walk playlist."
+      - "The opener at last night's gig completely stole the show."
+      - "Still humming that chorus from three days ago."
+      - "Bought a vinyl record even though I barely have shelf space."
+      - "Listening to early 2000s pop while cleaning hits so hard."
+      - "The bassline on this remix is ridiculously catchy."
+      - "Just discovered a band that sounds like summer driving."
+      - "My streaming recap is going to be completely unhinged this year."
+    burst:
+      - "Drop everything and listen to this."
+      - "Track four is unreal."
+      - "I need to see them live."
+      - "Putting this on max volume."
+      - "Why is this song so short?"
+      - "Instant favorite honestly."
+      - "Wait have you heard this artist?"
+      - "Sending you the link rn."
+    elaborations:
+      - "I already played it twelve times while walking home."
+      - "Every single transition on the album flows so smoothly."
+      - "We have to queue this up on the next drive."
+      - "I forgot how good live guitars sound in a small venue."
+      - "My neighbor probably knows all the lyrics by now."
+      - "Definitely going straight to my top playlist."
+    partner:
+      - "Ooh send the link, I need new music!"
+      - "Nice score on the concert tickets!"
+      - "What genre is the new album?"
+      - "I love when the opener surprises everyone."
+      - "Add it to our shared playlist!"
+      - "Haha my streaming recap is always chaotic too."
+
+  everyday:
+    user:
+      - "Accidentally bought three plants when I only went for soap."
+      - "My desk fairy lights finally arrived and my room looks cozy."
+      - "Tried baking cookies from scratch and somehow they turned out great!"
+      - "Spilled coffee on my sleeve ten seconds before stepping outside."
+      - "Reorganized my whole closet at midnight for zero reason."
+      - "The sunset tonight looked like someone turned the saturation up."
+      - "Bought a bright yellow umbrella so I stop losing them."
+      - "Finished all my errands before noon and felt unstoppable."
+      - "Spent twenty minutes picking out stickers for my laptop."
+      - "My alarm went off and I negotiated with it three times."
+      - "Cooked pasta with way too much garlic and zero regrets."
+      - "Found twenty bucks in an old winter coat pocket!"
+    burst:
+      - "Peak serotonin moment."
+      - "Do not judge me."
+      - "Honestly worth it."
+      - "My room looks so good now."
+      - "Why am I like this?"
+      - "Tiny victories all day."
+      - "Wait that actually worked."
+      - "Feeling weirdly productive today."
+    elaborations:
+      - "Little upgrades like that make studying way nicer."
+      - "I swear coat pocket money feels better than a paycheck."
+      - "At least I remembered to water the other plants too."
+      - "Next weekend I am definitely sleeping in."
+      - "My kitchen smells amazing right now."
+      - "Good thing I had a backup hoodie in my bag."
+    partner:
+      - "Free coat pocket money is the absolute best!"
+      - "Save me a cookie if any are left!"
+      - "Haha three plants is honestly restrained for you."
+      - "Your room setup must look super cozy now."
+      - "Glad the errands went smoothly!"
+      - "That sounds like a chaotic morning."

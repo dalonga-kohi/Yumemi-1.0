@@ -1,0 +1,19 @@
+{
+ "guild": {"id": "0", "name": "Direct Messages"},
+ "channel": {"id": "9001", "type": "DirectTextChat", "name": "ania"},
+ "messages": [
+  {"id": "1", "type": "Default", "timestamp": "2026-12-09T21:23:05.123+01:00", "content": "hej, co tam xd",
+   "author": {"id": "1", "name": "seb_test", "nickname": "Seb", "isBot": false}, "attachments": [], "embeds": [], "stickers": []},
+  {"id": "2", "type": "Reply", "timestamp": "2026-12-09T21:24:00.000+01:00", "content": "ok",
+   "author": {"id": "2", "name": "ania", "nickname": "Ania", "isBot": false}, "attachments": [], "embeds": [], "stickers": []},
+  {"id": "3", "type": "Default", "timestamp": "2026-12-09T21:25:00.000+01:00", "content": "",
+   "author": {"id": "2", "name": "ania", "nickname": "Ania", "isBot": false},
+   "attachments": [{"id": "5", "url": "https://cdn.example/x.png", "fileName": "x.png", "fileSizeBytes": 10}],
+   "embeds": [], "stickers": []},
+  {"id": "4", "type": "ChannelPinnedMessage", "timestamp": "2026-12-09T21:26:00.000+01:00", "content": "Pinned a message.",
+   "author": {"id": "2", "name": "ania", "nickname": "Ania", "isBot": false}, "attachments": [], "embeds": [], "stickers": []},
+  {"id": "5", "type": "Default", "timestamp": "broken", "content": "zepsute",
+   "author": {"id": "2", "name": "ania", "nickname": "Ania", "isBot": false}}
+ ],
+ "messageCount": 5
+}

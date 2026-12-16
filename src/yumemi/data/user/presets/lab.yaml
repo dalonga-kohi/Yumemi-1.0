@@ -1,0 +1,224 @@
+name: lab
+author: lab
+partner_name: alex
+fact_mention_prob: 0.16
+style:
+  lowercase_prob: 0.94
+  slang:
+    ngl: 0.26
+    xd: 0.24
+    fr: 0.12
+    lol: 0.12
+    tbh: 0.08
+  emoji_rate: 0.08
+  emojis: ["😅", "😭", "💀", "🐱", "🍜", "☕"]
+  typo_rate: 0.04
+  punctuation:
+    drop_period_prob: 0.92
+    exclamation_rate: 0.06
+    ellipsis_rate: 0.08
+    question_repeat_rate: 0.05
+  length_weights:
+    short: 0.45
+    medium: 0.40
+    long: 0.15
+  burstiness: 0.28
+  max_burst: 3
+  active_hours: [10, 23]
+
+facts:
+  cat_name: pixel
+  university: northbridge university
+  city: portland
+  favorite_food: ramen
+  hobby: indie games
+  favorite_drink: iced matcha
+
+fact_templates:
+  cat_name:
+    - "My cat {value} just walked right across my keyboard."
+    - "My cat is named {value} and he sleeps through all my calls."
+    - "Had to go buy extra treats for my cat {value} earlier."
+    - "Trying to debug while {value} sits directly on my notebook."
+    - "My cat {value} stared at the hallway wall for ten solid minutes."
+    - "Forgot to close the closet so {value} claimed my hoodie again."
+  university:
+    - "I study at {value} and the lab printers were broken all morning."
+    - "Walked across {value} in the rain just for a ten minute seminar."
+    - "The library basement at {value} is the only quiet spot left."
+    - "My professor at {value} pushed the project deadline back a day."
+    - "Still trying to figure out my schedule at {value} for next term."
+    - "Grabbed cheap coffee between lectures at {value} today."
+  city:
+    - "I live in {value} so the drizzle never really stops."
+    - "The bus across {value} took forever during rush hour."
+    - "Walking around {value} at night when the streets are empty hits different."
+    - "Found a tiny bookstore in {value} I somehow missed for years."
+    - "Rent in {value} keeps getting wilder every lease renewal."
+    - "The bridge view in {value} actually looked super clear this evening."
+  favorite_food:
+    - "My favorite food is {value} and I could eat it every night."
+    - "Ending up getting {value} after a rough week always fixes my mood."
+    - "Found a late night spot that makes legit {value} with rich broth."
+    - "Thinking about ordering {value} instead of cooking anything complicated."
+    - "Nothing beats a huge bowl of {value} when it is cold outside."
+    - "Tried making {value} at home and the kitchen looked like a warzone."
+  hobby:
+    - "My favorite hobby is {value} so I spent half the weekend testing builds."
+    - "Stayed up way too late playing {value} again."
+    - "Found a tiny developer making weird {value} with awesome soundtracks."
+    - "Whenever I burn out on coursework I just sink into {value}."
+    - "Been sketching level ideas inspired by {value} lately."
+    - "Half my wishlist is obscure {value} I will probably never finish."
+  favorite_drink:
+    - "My favorite drink is {value} even when it is freezing out."
+    - "Stopped by the corner cafe for an {value} before class."
+    - "Making {value} at home saves so much money once you get the ratio right."
+    - "My afternoon productivity runs entirely on {value}."
+    - "Ordered an {value} with oat milk and somehow felt awake again."
+    - "If a cafe messes up {value} I silently never go back."
+
+topics:
+  coding:
+    user:
+      - "Spent two hours chasing a bug that turned out to be a missing comma."
+      - "Refactored half the parser and somehow the tests got faster."
+      - "My terminal history is just git status fifty times in a row."
+      - "Finally got the training loop running without blowing up memory."
+      - "Wrote a quick script to automate renaming all my project files."
+      - "Staring at a stack trace that makes zero sense after midnight."
+      - "Switched my editor theme again instead of actually finishing the feature."
+      - "The unit tests pass locally and fail for the dumbest reason on another shell."
+      - "Just deleted three hundred lines of dead code and felt lighter immediately."
+      - "Read the docs twice and missed the one flag that solved everything."
+      - "Built a tiny benchmark script and the numbers actually surprised me."
+      - "Trying to keep the codebase clean before it turns into total spaghetti."
+    burst:
+      - "Wait it actually compiled."
+      - "Never mind spoke too soon."
+      - "Classic off by one error."
+      - "At least the logs are readable now."
+      - "Gonna take a quick break before I break main."
+      - "Okay that patch was way cleaner."
+    elaborations:
+      - "Honestly I should have written a small test first."
+      - "Half the time rubber ducking solves it in thirty seconds."
+      - "My brain feels fried after staring at diffs all afternoon."
+      - "Might clean up the config files tomorrow morning."
+      - "At least I caught it before demo day."
+      - "Every time I say quick fix it turns into a whole evening."
+    partner:
+      - "Did you figure out what caused that crash?"
+      - "That sounds like a classic late-night debugging session."
+      - "Are the tests green now at least?"
+      - "You should push a checkpoint before refactoring more."
+      - "How long did it take to track that down?"
+      - "Take a breather, fresh eyes usually spot it fast."
+
+  campus:
+    user:
+      - "The morning lecture felt like it lasted three full hours."
+      - "Barely made it to the seminar before the doors closed."
+      - "Our group project finally agreed on a topic after a whole week."
+      - "The study room whiteboard had someone else's wild math diagram on it."
+      - "My backpack feels like it is full of actual bricks today."
+      - "Skipped the noisy cafeteria and ate on the steps outside."
+      - "Finished the problem set with twenty minutes left before submission."
+      - "Half the class looked completely asleep during the slides."
+      - "The projector flickered nonstop while the TA tried to live code."
+      - "Got a decent seat near an outlet in the library for once."
+      - "Reading through twenty pages of notes trying to guess what is on the quiz."
+      - "Forgot my umbrella again so my notebook corners are slightly wavy."
+    burst:
+      - "My handwriting is unreadable today."
+      - "Need way more sleep than I got."
+      - "At least Friday is close."
+      - "The Wi-Fi dropped right during upload."
+      - "Survived another lab session."
+      - "Heading home right after this class."
+    elaborations:
+      - "The pace this term feels faster than last semester."
+      - "I really need to start assignments two days earlier."
+      - "Good thing the lecture recordings actually have decent audio."
+      - "My desk is completely buried under printouts right now."
+      - "Just hoping the midterm stays close to the practice sheet."
+      - "At least the lab partner pulls their weight."
+    partner:
+      - "Was the lecture at least useful for the assignment?"
+      - "How is the group project coming along?"
+      - "Sounds like a packed day on campus."
+      - "Did you get everything submitted on time?"
+      - "Make sure you catch up on sleep this weekend."
+      - "That sounds exhausting, hope tomorrow is lighter."
+
+  daily:
+    user:
+      - "Woke up five minutes before my alarm and still felt tired."
+      - "Tried organizing my desk and somehow made a bigger pile."
+      - "Walked to the grocery store and forgot the one thing I went for."
+      - "My headphones died right as I stepped onto the train."
+      - "Put on a lo-fi playlist and accidentally cleaned the whole kitchen."
+      - "The weather switched from sunny to pouring rain in ten minutes."
+      - "Lost track of time watching random restoration videos at midnight."
+      - "Finally folded the laundry that has been living on my chair."
+      - "Cooked a quick stir fry with whatever was left in the fridge."
+      - "Went for a short walk around the block to clear my head."
+      - "Set three reminders to mail that package and still walked past the box."
+      - "Opened my laptop to answer one message and fell down a wiki rabbit hole."
+    burst:
+      - "Zero focus today honestly."
+      - "Why does groceries take so much energy."
+      - "Small wins count I guess."
+      - "My sleep schedule is hanging by a thread."
+      - "At least the room looks tidy now."
+      - "Time moves way too fast on Sundays."
+    elaborations:
+      - "Trying to reset my routine before Monday hits."
+      - "Really need to write a checklist next time."
+      - "Funny how chores feel easier when I am avoiding harder tasks."
+      - "Nothing beats coming back inside after a cold walk."
+      - "I swear my charger vanishes whenever I need it."
+      - "Tomorrow I am actually going to bed before midnight."
+    partner:
+      - "Haha that happens to me at the grocery store constantly."
+      - "At least you got the kitchen cleaned up!"
+      - "Did you end up getting any rest after that?"
+      - "Sounds like a pretty chill evening overall."
+      - "What are you planning to do tomorrow?"
+      - "The weather has been totally unpredictable lately."
+
+  media:
+    user:
+      - "Started a new sci-fi show and accidentally watched four episodes straight."
+      - "Replayed an old soundtrack while working and got instant nostalgia."
+      - "Picked up a short novel from the used shelf and finished half tonight."
+      - "The boss fight music in this game goes way harder than it needs to."
+      - "Watched a documentary about old arcade hardware and got way too invested."
+      - "Can not decide whether to start a long RPG or keep it casual."
+      - "Found an ambient album that actually helps me concentrate."
+      - "The ending of that movie left me sitting through the entire credits."
+      - "Tried drawing a tiny sprite sheet just for fun."
+      - "Queued up three podcasts for the commute tomorrow."
+      - "Rewatched a comfort movie I have already seen ten times."
+      - "Discovered a tiny chiptune artist with like two hundred listeners."
+    burst:
+      - "The art direction is unreal."
+      - "Adding that soundtrack to my study playlist."
+      - "No spoilers though I am still halfway."
+      - "Totally worth staying up for."
+      - "I love finding hidden gems like that."
+      - "Send me recommendations if you have any."
+    elaborations:
+      - "It has been a while since a story pulled me in that fast."
+      - "Good sound design really carries an entire scene."
+      - "I always say one more chapter and then it is 1am."
+      - "Makes me want to build a tiny side project of my own."
+      - "Much better than doomscrolling for an hour."
+      - "Definitely going to revisit that one over the holidays."
+    partner:
+      - "Oh nice, what show did you start?"
+      - "I have been looking for a new soundtrack to work to."
+      - "No spoilers, I still need to check that out!"
+      - "Sounds like a solid way to unwind."
+      - "Would you recommend it?"
+      - "Send me the link to that album when you get a chance."

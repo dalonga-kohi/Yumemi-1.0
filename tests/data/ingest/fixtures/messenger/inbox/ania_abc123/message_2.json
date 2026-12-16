@@ -1,0 +1,34 @@
+{
+ "participants": [
+  {
+   "name": "Sebastian Test"
+  },
+  {
+   "name": "Ania \u00c5\u0081\u00c4\u0099cka"
+  }
+ ],
+ "title": "Ania \u00c5\u0081\u00c4\u0099cka",
+ "is_still_participant": true,
+ "thread_path": "inbox/ania_abc123",
+ "magic_words": [],
+ "messages": [
+  {
+   "sender_name": "Ania \u00c5\u0081\u00c4\u0099cka",
+   "timestamp_ms": 1796847900000,
+   "content": "Za\u00c5\u00bc\u00c3\u00b3\u00c5\u0082\u00c4\u0087 g\u00c4\u0099\u00c5\u009bl\u00c4\u0085 ja\u00c5\u00ba\u00c5\u0084",
+   "type": "Generic"
+  },
+  {
+   "sender_name": "Sebastian Test",
+   "timestamp_ms": 1796847850000,
+   "content": "no hej",
+   "type": "Generic"
+  },
+  {
+   "sender_name": "Ania \u00c5\u0081\u00c4\u0099cka",
+   "timestamp_ms": 1796847780000,
+   "content": "Cze\u00c5\u009b\u00c4\u0087",
+   "type": "Generic"
+  }
+ ]
+}

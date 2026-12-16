@@ -1,0 +1,51 @@
+name: lab
+seed: 1337
+tokenizer:
+  spec: {kind: char}
+shard_tokens: 16777216
+corpora:
+  general:
+    kind: text
+    sources:
+      - kind: tiny_shakespeare
+        params: {chunk_chars: 2000}
+    steps:
+      - kind: normalize
+      - kind: exact_dedup
+    splitter:
+      kind: hash
+      params: {fractions: {train: 0.9, val: 0.1}}
+  user:
+    kind: chat
+    sources:
+      - kind: synthetic_user
+        params: {persona: lab, n_user_messages: 300, days: 30, template_holdout_fraction: 0.2}
+    steps:
+      - kind: normalize
+      - kind: exact_dedup
+    splitter:
+      kind: by_session_date
+      params: {test_fraction: 0.2, val_fraction: 0.1}
+  personas:
+    kind: chat
+    sources:
+      - kind: synthetic_user
+        params: {persona: formal, n_user_messages: 300, seed_offset: 1}
+      - kind: synthetic_user
+        params: {persona: bursty, n_user_messages: 300, seed_offset: 2}
+      - kind: synthetic_user
+        params: {persona: pl_en_student, n_user_messages: 300, seed_offset: 3}
+    steps:
+      - kind: normalize
+      - kind: exact_dedup
+    splitter:
+      kind: by_session_date
+      params: {test_fraction: 0.2, val_fraction: 0.1}
+probes:
+  facts:
+    kind: synthetic_user_facts
+    params: {persona: lab}
+  safety:
+    kind: safety
+trace:
+  level: debug

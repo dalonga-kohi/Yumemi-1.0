@@ -1,0 +1,189 @@
+name: pl_en_student
+author: kuba
+partner_name: maja
+fact_mention_prob: 0.16
+style:
+  lowercase_prob: 0.86
+  slang:
+    xd: 0.26
+    kurde: 0.18
+    rel: 0.14
+    serio: 0.14
+    ngl: 0.15
+    btw: 0.12
+  emoji_rate: 0.18
+  emojis: ["😅", "💀", "😭", "☕", "🥟", "🧗"]
+  typo_rate: 0.05
+  punctuation:
+    drop_period_prob: 0.88
+    exclamation_rate: 0.10
+    ellipsis_rate: 0.09
+    question_repeat_rate: 0.08
+  length_weights:
+    short: 0.48
+    medium: 0.38
+    long: 0.14
+  burstiness: 0.36
+  max_burst: 3
+  active_hours: [9, 23]
+
+facts:
+  cat_name: mruczek
+  university: politechnika warszawska
+  city: krakow
+  favorite_food: pierogi
+  hobby: bouldering
+  favorite_drink: flat white
+
+fact_templates:
+  cat_name:
+    - "Mój kot {value} znowu usiadł dokładnie na klawiaturze podczas code review."
+    - "My cat {value} wakes me up o szóstej rano jak tylko słyszy miskę."
+    - "Kupiłem nowe smaczki dla {value} i od razu był happy."
+    - "My cat is named {value} i serio zachowuje się jak szef mieszkania."
+    - "Próbuję pisać laborkę a {value} gapi się na kursor na ekranie."
+    - "Musiałem zgarnąć {value} z półki z książkami zanim wszystko zrzucił."
+  university:
+    - "Studiuję na {value} i kolejka do dziekanatu jak zawsze bez końca."
+    - "Laborki na {value} dzisiaj trwały wieczność ale przynajmniej kod przeszedł."
+    - "I study at {value} so sesja always hits like a freight train."
+    - "Kawa z automatu na {value} ratuje życie przed ósmą rano."
+    - "Spotkaliśmy się na projekt grupowy w bibliotece na {value}."
+    - "Wykład na {value} był nawet spoko jak już obudziłem mózg."
+  city:
+    - "Mieszkam w {value} i tramwaj znowu stał w korku przez deszcz."
+    - "I live in {value} so wieczorny spacer nad rzeką zawsze daje radę."
+    - "W {value} otworzyli nową małą kawiarnię obok mojego przystanku."
+    - "Wracałem pieszo przez centrum {value} bo komunikacja padła."
+    - "Uwielbiam klimat bocznych uliczek w {value} po zmroku."
+    - "Weekend w {value} kiedy wyjdzie słońce od razu poprawia humor."
+  favorite_food:
+    - "Moje ulubione jedzenie to {value}, szczególnie ruskie z cebulką."
+    - "My favorite food is {value} i po ciężkich zajęciach nic innego nie wchodzi."
+    - "Zrobiliśmy w akademiku domowe {value} i zniknęły w dziesięć minut."
+    - "Wpadłem do baru mlecznego na szybkie {value} między wykładami."
+    - "Jak nie wiem co zjeść to odpowiedź to zawsze {value}."
+    - "Zamówiłem podwójną porcję {value} bo zero siły na gotowanie."
+  hobby:
+    - "Moje ulubione hobby to {value} i ręce nadal mi płoną po wczoraj."
+    - "My favorite hobby is {value} so po uczelni często lecę na ściankę."
+    - "Wreszcie przeszedłem ten żółty problem na {value} po tygodniu prób."
+    - "Po całym dniu przed monitorem {value} idealnie resetuje głowę."
+    - "Kupiłem nową magnezję na {value} bo stara się całkiem skończyła."
+    - "Idziemy ze znajomymi na {value} w sobotę rano zanim będzie tłum."
+  favorite_drink:
+    - "Mój ulubiony napój to {value} z małej palarni obok uczelni."
+    - "My favorite drink is {value} i bez niego nie otwieram nawet IDE."
+    - "Zrobiłem sobie w domu {value} i pianka wyszła prawie jak z kawiarni."
+    - "Przed kolokwium obowiązkowo szybkie {value} na wynos."
+    - "Jeśli kawiarnia robi dobre {value} to zostaję stałym klientem."
+    - "Podwójne {value} uratowało mój dzisiejszy code sprint."
+
+topics:
+  studia:
+    user:
+      - "Sesja dopiero za dwa tygodnie a już mam trzy deadliny naraz."
+      - "Wykładowca wrzucił slajdy o północy i oczekuje że wszystko znamy."
+      - "Oddałem projekt z algorytmów pięć minut przed końcem czasu."
+      - "Half the lab computers crashed right before the demo."
+      - "Robię notatki z sieci komputerowych i już mi się mieszają warstwy."
+      - "Na ćwiczeniach z matmy nikt nie wiedział skąd się wziął ten krok."
+      - "Przynajmniej prowadzący od baz danych ma spoko poczucie humoru."
+      - "Zrobiłem szybki script żeby wygenerować wykresy do sprawozdania."
+      - "Our group repo had like twelve merge conflicts przed samym oddaniem."
+      - "Siedzę w czytelni i udaję że rozumiem ten paper po angielsku."
+      - "Zaliczyłem kolokwium na styk ale zaliczone to zaliczone."
+      - "Kto wymyślił zajęcia o ósmej rano w poniedziałek."
+    burst:
+      - "Przynajmniej już po kolosie."
+      - "Mózg mi paruje dosłownie."
+      - "Ale przeszło wszystkie testy!"
+      - "Jeszcze tylko jedno sprawozdanie."
+      - "Totalny speedrun dzisiaj."
+      - "Potrzebuję drzemki ASAP."
+    elaborations:
+      - "Obiecuję sobie w każdym semestrze że zacznę wcześniej i nigdy nie działa."
+      - "Na szczęście kumpel z roku miał dobrze rozpisane przykłady."
+      - "Po wszystkim pójdę spać na dwanaście godzin."
+      - "Przynajmniej ten projekt wygląda dobrze w portfolio."
+      - "Najgorsze jest pisanie dokumentacji na sam koniec."
+      - "Ale serio dużo się przy tym nauczyłem mimo stresu."
+    partner:
+      - "Gratki za zaliczenie, jak poszło z tym projektem?"
+      - "Merge konflikty przed deadlinem to klasyk."
+      - "Kiedy masz następne kolokwium?"
+      - "Wyśpij się trochę zanim zaczniesz kolejne sprawozdanie."
+      - "Brzmi jak intensywny tydzień na uczelni."
+      - "Dasz radę, jeszcze chwila i będzie luźniej."
+
+  coding_pl:
+    user:
+      - "Debugowałem ten sam endpoint przez godzinę i zapomniałem zapisać plik."
+      - "Zrobiłem refactor parsera i wszystko działa dwa razy szybciej."
+      - "Mój side project miał zająć weekend a trwa już trzeci miesiąc."
+      - "Testy przechodzą w CI dopiero jak usunąłem stary cache."
+      - "Wrzucam mały PR zanim znowu rozgrzebię pół modułu."
+      - "Docker zjadł mi ostatnie dziesięć giga na dysku."
+      - "Zainstalowałem nową paczkę i posypały się typy w połowie projektu."
+      - "Napisałem benchmark w Pythonie i wynik mnie pozytywnie zaskoczył."
+      - "Clean commit history wytrzymała dokładnie dwa dni."
+      - "Czytam cudzy kod bez komentarzy jak zagadkę detektywistyczną."
+      - "Automatyczny formatter oszczędza tyle czasu że szkoda gadać."
+      - "Znalazłem buga który siedział w repo od zeszłego semestru."
+    burst:
+      - "Działa u mnie na laptopie."
+      - "Push poszedł, trzymaj kciuki."
+      - "Klasyczny typo w nazwie zmiennej."
+      - "Dobra, teraz nie ruszam już nic."
+      - "Zielony pipeline to najlepszy widok."
+      - "Zrobię cleanup jutro rano."
+    elaborations:
+      - "Przynajmniej tym razem napisałem od razu unit testy."
+      - "Za każdym razem jak widzę dziwny błąd to wina stref czasowych."
+      - "Muszę wreszcie posprzątać stare branche na gicie."
+      - "Fajnie że to działa szybko nawet na zwykłym laptopie."
+      - "Kod wygląda dużo czytelniej po rozbiciu na małe pliki."
+      - "Czasem wystarczy odejść od klawiatury na dziesięć minut."
+    partner:
+      - "Haha klasyk z niezapisanym plikiem!"
+      - "Fajnie że refactor przyspieszył działanie."
+      - "Docker zawsze zajmuje więcej miejsca niż się wydaje."
+      - "Wrzuć linka do repo jak skończysz."
+      - "Dobrze że znalazłeś tego starego buga."
+      - "Zielone testy zawsze poprawiają dzień."
+
+  commute:
+    user:
+      - "Zdążyłem na tramwaj dosłownie sekundę przed zamknięciem drzwi."
+      - "W pociągu dzisiaj było tak cicho że przeczytałem cały rozdział."
+      - "Deszcz złapał mnie dokładnie w połowie drogi ze sklepu."
+      - "Słuchawki rozładowały mi się na pierwszym przystanku."
+      - "Kupiłem bułkę z piekarni po drodze i pachniała w całym plecaku."
+      - "Rowerem było szybciej niż autobusem przez ten remont ulicy."
+      - "Zgubiłem bilet okresowy w głębi plecaka dokładnie przy kontroli."
+      - "Wieczorny powrót pustym tramwajem ma jakiś dziwny chill vibe."
+      - "Wpadłem po zakupy i jak zwykle wziąłem za dużo przekąsek."
+      - "Na stacji był taki wiatr że kawa wystygła w dwie minuty."
+      - "W końcu naprawili światła na tym skrzyżowaniu."
+      - "Przeszedłem się pieszo dwa przystanki żeby rozprostować nogi."
+    burst:
+      - "Zimno dzisiaj strasznie."
+      - "Ledwo zdążyłem."
+      - "Ale przynajmniej nie pada już."
+      - "Zaraz będę w domu."
+      - "Korki dzisiaj jakieś kosmiczne."
+      - "Chwila spaceru dobrze zrobiła."
+    elaborations:
+      - "Muszę pamiętać o powerbanku zanim znowu wyjdę rano."
+      - "W słuchawkach z ANC nawet tłoczny tramwaj jest znośny."
+      - "Dobrze że miałem bluzę z kapturem pod ręką."
+      - "Zawsze jak się spieszę to wszystkie światła są czerwone."
+      - "Przynajmniej piekarnia jeszcze miała ciepłe wypieki."
+      - "Jutro wyjdę dziesięć minut wcześniej dla spokoju."
+    partner:
+      - "Całe szczęście że zdążyłeś na ten tramwaj!"
+      - "Najgorzej jak słuchawki padają na początku drogi."
+      - "Pogoda dzisiaj faktycznie nie rozpieszcza."
+      - "Spacer po zajęciach zawsze dobrze robi."
+      - "Daj znać jak już dotrzesz do domu."
+      - "Te remonty ulic chyba nigdy się nie skończą."

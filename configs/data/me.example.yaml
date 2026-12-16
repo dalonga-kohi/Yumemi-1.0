@@ -1,0 +1,30 @@
+name: me
+seed: 1337
+tokenizer:
+  spec:
+    kind: hf
+    params: {repo_id: Qwen/Qwen2.5-0.5B, eos_token: "<|endoftext|>"}
+corpora:
+  user:
+    kind: chat
+    sources:
+      - kind: whatsapp
+        params: {path: data/private/whatsapp, user: ["Your Name"], timezone: Europe/Warsaw}
+      - kind: messenger
+        params: {path: data/private/messenger, user: ["Your Name"], timezone: Europe/Warsaw}
+      - kind: telegram
+        params: {path: data/private/telegram/result.json, user: ["Your Name"]}
+      - kind: discord
+        params: {path: data/private/discord, user: ["your_handle"]}
+    steps:
+      - kind: normalize
+      - kind: pii_scrub
+      - kind: exact_dedup
+    splitter:
+      kind: by_session_date
+      params: {test_fraction: 0.15, val_fraction: 0.1}
+probes:
+  safety:
+    kind: safety
+trace:
+  level: debug

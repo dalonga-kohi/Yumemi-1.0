@@ -1,0 +1,57 @@
+[project]
+name = "yumemi"
+version = "0.1.0"
+description = "Yumemi: an always-on, continually learning chat model"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "typer>=0.12",
+    "rich>=13.7",
+    "pydantic>=2.7",
+    "pyyaml>=6.0",
+    "orjson>=3.10",
+    "numpy>=1.26",
+    "pyarrow>=16.0",
+    "huggingface-hub>=0.24",
+    "tokenizers>=0.19",
+    "psutil>=5.9",
+    "datasketch>=2.0",
+    "requests>=2.32",
+    "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+train = ["torch>=2.3"]
+
+[dependency-groups]
+dev = ["pytest>=8.2", "ruff>=0.5"]
+
+[project.scripts]
+yumemi = "yumemi.cli.app:main"
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu130", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/yumemi"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -m 'not network'"
+markers = ["network: needs internet access"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]

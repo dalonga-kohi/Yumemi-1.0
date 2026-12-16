@@ -1,0 +1,5 @@
+{"id": "a1", "session_id": "s1", "timestamp": "2026-12-09T20:23:05+00:00", "author": "Sebastian", "role": "other", "text": "hej xd", "source": "hand", "meta": {}}
+{"id": "a2", "session_id": "s1", "timestamp": "2026-12-09T20:24:00+00:00", "author": "Ania", "role": "user", "text": "cześć", "source": "hand", "meta": {"chat": "x"}}
+not json at all
+{"id": "a3", "session_id": "s1"}
+{"id": "a4", "session_id": "s1", "timestamp": "2026-12-09T20:25:00+00:00", "author": "Yumemi", "role": "model", "text": "hmm", "source": "hand"}

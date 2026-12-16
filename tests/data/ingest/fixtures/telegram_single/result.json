@@ -1,0 +1,20 @@
+{
+ "name": "Ania",
+ "type": "personal_chat",
+ "id": 4242,
+ "messages": [
+  {"id": 1, "type": "message", "date": "2026-12-09T20:23:05", "date_unixtime": "1796847785",
+   "from": "Sebastian", "from_id": "user1001", "text": "hej, co tam?", "text_entities": []},
+  {"id": 2, "type": "message", "date": "2026-12-09T20:24:10", "date_unixtime": "1796847850",
+   "from": "Ania", "from_id": "user2002", "photo": "photos/photo_1.jpg", "text": "", "text_entities": []},
+  {"id": 3, "type": "message", "date": "2026-12-09T20:25:00", "date_unixtime": "1796847900",
+   "from": "Ania", "from_id": "user2002",
+   "text": ["zobacz ", {"type": "link", "text": "https://example.org/zażółć"}, " xd"],
+   "text_entities": []},
+  {"id": 4, "type": "service", "date": "2026-12-09T20:26:30", "date_unixtime": "1796847990",
+   "actor": "Ania", "actor_id": "user2002", "action": "phone_call", "text": ""},
+  {"id": 5, "type": "message", "date": "2026-12-09T20:27:00", "date_unixtime": "1796848020",
+   "from": "Sebastian", "from_id": "user1001", "text": [{"type": "bold", "text": "Żółć"}, " ", {"type": "pre", "text": "x = 1"}]},
+  {"id": 6, "type": "message", "date": "not a date", "from": "Ania", "text": "zepsute"}
+ ]
+}

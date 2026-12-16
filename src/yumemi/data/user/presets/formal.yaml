@@ -1,0 +1,183 @@
+name: formal
+author: eleanor
+partner_name: marcus
+fact_mention_prob: 0.14
+style:
+  lowercase_prob: 0.0
+  slang: {}
+  emoji_rate: 0.0
+  emojis: []
+  typo_rate: 0.004
+  punctuation:
+    drop_period_prob: 0.0
+    exclamation_rate: 0.02
+    ellipsis_rate: 0.0
+    question_repeat_rate: 0.0
+  length_weights:
+    short: 0.08
+    medium: 0.34
+    long: 0.58
+  burstiness: 0.03
+  max_burst: 2
+  active_hours: [8, 21]
+
+facts:
+  cat_name: barnaby
+  university: oxford
+  city: edinburgh
+  favorite_food: risotto
+  hobby: bookbinding
+  favorite_drink: earl grey
+
+fact_templates:
+  cat_name:
+    - "My cat {value} insisted on occupying my reading armchair throughout the afternoon."
+    - "I named my cat {value}, and he remains remarkably particular about his feeding schedule."
+    - "Even {value}, who usually ignores visitors, came downstairs when the parcel arrived."
+    - "I had to move my manuscripts before {value} decided they were a suitable cushion."
+    - "While I drafted my notes, {value} watched the sparrows from the window ledge."
+    - "Taking {value} to the veterinarian required considerably more diplomacy than anticipated."
+  university:
+    - "During my years at {value}, I spent nearly every winter evening in the archive room."
+    - "I still exchange letters with a former colleague from {value} regarding our seminar papers."
+    - "The lecture halls at {value} taught me to appreciate concise argumentation."
+    - "An exhibition catalog from {value} arrived in this morning's post."
+    - "My academic foundation at {value} continues to shape how I structure long essays."
+    - "Whenever I return to {value}, the quiet courtyards feel remarkably unchanged."
+  city:
+    - "Living in {value} means one learns to carry a reliable wool coat in every season."
+    - "The stone terraces across {value} look especially striking in the late autumn light."
+    - "I took a brisk morning walk along the quieter streets of {value} before breakfast."
+    - "A small antiquarian shop in {value} set aside two nineteenth-century volumes for me."
+    - "The mist over {value} cleared just in time for the evening chamber recital."
+    - "Despite the bracing wind, I cannot imagine residing anywhere other than {value}."
+  favorite_food:
+    - "A carefully prepared mushroom {value} remains my favorite food for a quiet Sunday dinner."
+    - "Whenever guests visit, I tend to serve {value} alongside roasted seasonal vegetables."
+    - "Patience is essential when making {value}, as rushing the stock ruins the texture."
+    - "I dined at a modest trattoria that served an extraordinarily balanced {value}."
+    - "Nothing restores one's spirits after a long journey quite like warm {value}."
+    - "I refined my recipe for {value} last weekend by adding a touch of saffron."
+  hobby:
+    - "I devoted Saturday afternoon to {value}, stitching a linen spine for a worn paperback."
+    - "My favorite hobby is {value}, largely because it rewards careful measurement and patience."
+    - "A new set of bone folders arrived for my {value} workbench earlier this week."
+    - "After hours of correspondence, {value} provides a welcome tactile counterweight."
+    - "I selected marbled endpapers for my latest {value} restoration project."
+    - "Practicing {value} has given me far deeper respect for traditional printmakers."
+  favorite_drink:
+    - "I always begin my morning correspondence with a freshly brewed pot of {value}."
+    - "My favorite drink is {value}, preferably steeped for exactly three minutes without sugar."
+    - "The bergamot aroma of a proper {value} makes rainy afternoons far more agreeable."
+    - "I replenished my tin of loose-leaf {value} from the merchant near the square."
+    - "A warm cup of {value} accompanied my review of the committee minutes."
+    - "Few daily rituals bring me as much quiet satisfaction as afternoon {value}."
+
+topics:
+  literature:
+    user:
+      - "I finished rereading a nineteenth-century collection of travel essays this afternoon."
+      - "The margin annotations in second-hand editions often tell an intriguing parallel story."
+      - "I have been comparing two translations of the same treatise to examine their cadence."
+      - "A well-paced biography balances archival precision with genuine narrative restraint."
+      - "I catalogued the top two shelves of my study and uncovered several forgotten pamphlets."
+      - "Clear prose almost always emerges from pruning unnecessary qualifiers during revision."
+      - "The historian's footnotes proved nearly as illuminating as the primary chapters."
+      - "I attended a modest book launch where the author spoke thoughtfully about primary sources."
+      - "Reading aloud remains my preferred method for testing whether a paragraph flows smoothly."
+      - "The preface outlined the methodological assumptions with admirable clarity."
+      - "I borrowed an out-of-print monograph from the reference library for weekend study."
+      - "Modern editions rarely match the generous margins of mid-century typesetting."
+    burst:
+      - "I shall send you the citation shortly."
+      - "The third chapter in particular merits close reading."
+      - "It reminded me immediately of our earlier conversation."
+      - "I intend to draft a brief response tomorrow."
+      - "The bibliography alone was worth consulting."
+      - "Perhaps we might discuss it over tea next week."
+    elaborations:
+      - "Consequently, I spent an additional hour verifying the original correspondence cited in the appendix."
+      - "One seldom encounters such measured prose in contemporary commentary, which made the experience refreshing."
+      - "I made extensive notes in my commonplace book so that I might revisit the central argument later."
+      - "It struck me that the author anticipated several debates that persist in the field today."
+      - "Taking the time to read without interruption yields insights that rapid skimming invariably misses."
+      - "I would be glad to lend you my copy once I have completed the concluding section."
+    partner:
+      - "That sounds like a rewarding read; which author were you revisiting?"
+      - "I completely agree about the value of well-kept footnotes."
+      - "Please do share the reference when you have a moment."
+      - "Have you found the newer translation more faithful to the tone?"
+      - "Your library must be wonderfully organized now."
+      - "I would welcome the chance to hear your thoughts on the final chapter."
+
+  correspondence:
+    user:
+      - "I spent the morning replying to three overdue letters from colleagues abroad."
+      - "Drafting a concise memorandum takes far more deliberation than writing a hurried note."
+      - "The committee circulated the revised agenda slightly earlier than customary this month."
+      - "I prepared a structured summary of our recommendations ahead of Thursday's meeting."
+      - "It is always reassuring when a complex scheduling matter resolves without confusion."
+      - "I reviewed the editorial proofs line by line and marked only minor punctuation adjustments."
+      - "A courteous disagreement frequently sharpens an argument far better than polite consensus."
+      - "I archived last quarter's correspondence in chronological order before noon."
+      - "The guest lecturer confirmed her travel itinerary and requested a quiet morning beforehand."
+      - "I prefer composing thoughtful replies in the evening when the household is settled."
+      - "Our joint proposal benefited enormously from tightening the opening section."
+      - "I enclosed a brief thank-you card with the returned reference materials."
+    burst:
+      - "Everything is now accounted for."
+      - "I await their confirmation by Friday."
+      - "The revised schedule appears entirely workable."
+      - "Kindly let me know if any detail requires clarification."
+      - "I believe the phrasing is now suitably exact."
+      - "That concludes the administrative portion of the week."
+    elaborations:
+      - "Moreover, maintaining clear records prevents misunderstandings several months down the line."
+      - "I find that setting aside a dedicated hour each morning keeps the desk remarkably orderly."
+      - "Although the revisions required patience, the resulting document reads with far greater authority."
+      - "I hope the recipient will appreciate the care taken to address each question individually."
+      - "With those obligations fulfilled, I can devote the remainder of the afternoon to research."
+      - "Please feel free to suggest amendments if you notice anything I may have overlooked."
+    partner:
+      - "Thank you for keeping everything so well coordinated."
+      - "Did the committee accept the proposed timeline?"
+      - "I appreciate how thoroughly you checked the proofs."
+      - "Thursday afternoon works nicely on my end as well."
+      - "It must feel good to clear out that backlog of letters."
+      - "Let me know if you would like a second pair of eyes on the summary."
+
+  architecture:
+    user:
+      - "I paused along the crescent to admire the proportion of the Georgian stonework."
+      - "Restoring historic timber windows requires craftsmanship that is increasingly scarce."
+      - "The museum's new gallery wing introduces natural daylight without overwhelming the facade."
+      - "A public square succeeds primarily when pedestrians feel unhurried while crossing it."
+      - "I attended an evening lecture on nineteenth-century railway bridges and masonry arches."
+      - "The acoustics inside the old conservatory remain remarkably crisp from the back rows."
+      - "Good civic buildings age gracefully because their materials weather with dignity."
+      - "I sketched the ironwork gate outside the botanical garden during my lunch walk."
+      - "The exhibition featured original ink elevations drawn with astonishing precision."
+      - "Subtle changes in street paving often define a neighborhood's atmosphere more than signage."
+      - "The library reading room underwent careful conservation without losing its historic quiet."
+      - "I noticed a carved lintel above a doorway I must have passed a hundred times before."
+    burst:
+      - "The craftsmanship truly endures."
+      - "Natural stone ages with remarkable grace."
+      - "I took several reference photographs for later."
+      - "The lighting at dusk accentuated every cornice."
+      - "It is heartening to see thoughtful preservation."
+      - "We ought to visit the exhibition before it closes."
+    elaborations:
+      - "When one slows down enough to look upward, entire decades of urban history become legible."
+      - "The curator explained how local quarries supplied almost every facade along that avenue."
+      - "I found myself comparing its restraint with the rather noisy glass towers erected elsewhere."
+      - "Such details remind us that durability and beauty were once treated as inseparable aims."
+      - "The accompanying booklet included archival photographs from the early nineteen-hundreds."
+      - "I intend to walk that same route again once the winter trees have lost their leaves."
+    partner:
+      - "That lecture on masonry bridges sounds fascinating."
+      - "You always notice architectural details I walk straight past."
+      - "How long is the exhibition running at the museum?"
+      - "The botanical garden is lovely this time of year."
+      - "Good daylighting makes such a difference in gallery spaces."
+      - "I would be glad to see your sketch the next time we meet."
